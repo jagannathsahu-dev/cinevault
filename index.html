@@ -1,0 +1,468 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>CineVault — Stream & Download</title>
+  <link rel="stylesheet" href="style.css"/>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:wght@300;400;500;600&family=Playfair+Display:ital,wght@1,700&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+</head>
+<body>
+
+<!-- ── NAVBAR ── -->
+<nav class="navbar" id="navbar">
+  <div class="nav-logo">
+    <span class="logo-icon"><i class="fa-solid fa-film"></i></span>
+    <span class="logo-text">CINE<span class="logo-accent">VAULT</span></span>
+  </div>
+  <ul class="nav-links">
+    <li><a href="#" class="nav-link active" data-section="home">Home</a></li>
+    <li><a href="#" class="nav-link" data-section="movies">Movies</a></li>
+    <li><a href="#" class="nav-link" data-section="series">Web Series</a></li>
+    <li><a href="#" class="nav-link" data-section="trending">Trending</a></li>
+    <li><a href="#" class="nav-link" data-section="genres">Genres</a></li>
+  </ul>
+  <div class="nav-actions">
+    <div class="search-wrapper">
+      <input type="text" id="searchInput" class="search-input" placeholder="Search titles…"/>
+      <i class="fa-solid fa-magnifying-glass search-icon"></i>
+      <button class="imdb-search-toggle" id="imdbToggleBtn" title="Search by IMDB ID">
+        <span class="imdb-badge-btn">IMDb</span>
+      </button>
+    </div>
+    <button class="btn-watchlist" id="navWatchlistBtn"><i class="fa-regular fa-bookmark"></i> Watchlist</button>
+    <button class="btn-request-nav" id="openRequestBtn"><i class="fa-solid fa-circle-plus"></i> Request</button>
+    <button class="btn-auth-nav" id="authNavBtn" style="display:none"><i class="fa-regular fa-user"></i> <span id="authNavLabel">Sign In</span></button>
+  </div>
+  <button class="hamburger" id="hamburger"><i class="fa-solid fa-bars"></i></button>
+</nav>
+
+<!-- Mobile Menu -->
+<div class="mobile-menu" id="mobileMenu">
+  <ul>
+    <li><a href="#" data-section="home">Home</a></li>
+    <li><a href="#" data-section="movies">Movies</a></li>
+    <li><a href="#" data-section="series">Web Series</a></li>
+    <li><a href="#" data-section="trending">Trending</a></li>
+    <li><a href="#" data-section="genres">Genres</a></li>
+  </ul>
+</div>
+
+<!-- ── HERO ── -->
+<section class="hero" id="heroSection">
+  <div class="hero-bg" id="heroBg"></div>
+  <div class="hero-overlay"></div>
+  <div class="hero-content">
+    <div class="hero-badge"><i class="fa-solid fa-circle-play"></i> Featured Today</div>
+    <h1 class="hero-title" id="heroTitle">Dune: Part Two</h1>
+    <div class="hero-meta">
+      <span class="badge-year">2024</span>
+      <span class="badge-rating"><i class="fa-solid fa-star"></i> 8.8</span>
+      <span class="badge-genre">Sci-Fi · Epic</span>
+      <span class="badge-duration"><i class="fa-regular fa-clock"></i> 2h 46m</span>
+    </div>
+    <p class="hero-desc" id="heroDesc">Paul Atreides unites with Chani and the Fremen while on a warpath of revenge against the conspirators who destroyed his family. Facing a choice between the love of his life and the fate of the known universe, he endeavors to prevent a terrible future only he can foresee.</p>
+    <div class="hero-actions">
+      <button class="btn-play" id="heroPlayBtn"><i class="fa-solid fa-play"></i> Watch Now</button>
+      <button class="btn-download hero-dl"><i class="fa-solid fa-download"></i> Download</button>
+      <button class="btn-info"><i class="fa-solid fa-circle-info"></i> More Info</button>
+    </div>
+  </div>
+  <div class="hero-scroll-hint">
+    <i class="fa-solid fa-chevron-down"></i>
+  </div>
+</section>
+
+<!-- ── MAIN CONTENT ── -->
+<main class="main-content">
+
+  <!-- Genre Filter -->
+  <div class="genre-filter-bar" id="genreFilterBar">
+    <button class="genre-pill active" data-genre="all">All</button>
+    <button class="genre-pill" data-genre="action">Action</button>
+    <button class="genre-pill" data-genre="drama">Drama</button>
+    <button class="genre-pill" data-genre="comedy">Comedy</button>
+    <button class="genre-pill" data-genre="thriller">Thriller</button>
+    <button class="genre-pill" data-genre="sci-fi">Sci-Fi</button>
+    <button class="genre-pill" data-genre="horror">Horror</button>
+    <button class="genre-pill" data-genre="romance">Romance</button>
+    <button class="genre-pill" data-genre="animation">Animation</button>
+  </div>
+
+  <!-- Trending Now -->
+  <section class="content-section" id="trendingSection">
+    <div class="section-header">
+      <h2 class="section-title"><span class="title-accent">🔥</span> Trending Now</h2>
+      <a href="#" class="see-all">See All <i class="fa-solid fa-arrow-right"></i></a>
+    </div>
+    <div class="cards-row" id="trendingRow"></div>
+  </section>
+
+  <!-- Movies -->
+  <section class="content-section" id="moviesSection">
+    <div class="section-header">
+      <h2 class="section-title"><span class="title-accent">🎬</span> Latest Movies</h2>
+      <a href="#" class="see-all">See All <i class="fa-solid fa-arrow-right"></i></a>
+    </div>
+    <div class="cards-row" id="moviesRow"></div>
+  </section>
+
+  <!-- Web Series -->
+  <section class="content-section" id="seriesSection">
+    <div class="section-header">
+      <h2 class="section-title"><span class="title-accent">📺</span> Web Series</h2>
+      <a href="#" class="see-all">See All <i class="fa-solid fa-arrow-right"></i></a>
+    </div>
+    <div class="cards-row" id="seriesRow"></div>
+  </section>
+
+  <!-- Top Rated -->
+  <section class="content-section" id="topRatedSection">
+    <div class="section-header">
+      <h2 class="section-title"><span class="title-accent">⭐</span> Top Rated</h2>
+      <a href="#" class="see-all">See All <i class="fa-solid fa-arrow-right"></i></a>
+    </div>
+    <div class="cards-row" id="topRatedRow"></div>
+  </section>
+
+  <!-- Search Results -->
+  <section class="content-section hidden" id="searchSection">
+    <div class="section-header">
+      <h2 class="section-title">Search Results</h2>
+    </div>
+    <div class="cards-grid" id="searchResults"></div>
+  </section>
+
+  <!-- IMDB ID Search Results -->
+  <section class="content-section hidden" id="imdbSection">
+    <div class="section-header">
+      <h2 class="section-title"><span class="title-accent">🎯</span> IMDB Search Result</h2>
+      <button class="see-all" id="clearImdbBtn"><i class="fa-solid fa-xmark"></i> Clear</button>
+    </div>
+    <div id="imdbResult"></div>
+  </section>
+
+  <!-- ── REQUEST CONTENT BANNER ── -->
+  <section class="request-banner" id="requestBanner">
+    <div class="request-banner-inner">
+      <div class="request-banner-icon"><i class="fa-solid fa-clapperboard"></i></div>
+      <div class="request-banner-text">
+        <h3>Can't find what you're looking for?</h3>
+        <p>Request any movie or web series — we'll add it for you within 24–48 hours.</p>
+      </div>
+      <button class="btn-play" id="openRequestBanner"><i class="fa-solid fa-paper-plane"></i> Request Content</button>
+    </div>
+  </section>
+
+</main>
+
+<!-- ── MODAL: Content Detail ── -->
+<div class="modal-overlay" id="modalOverlay">
+  <div class="modal" id="contentModal">
+    <button class="modal-close" id="modalClose"><i class="fa-solid fa-xmark"></i></button>
+    <div class="modal-hero" id="modalHero"></div>
+    <div class="modal-body">
+      <div class="modal-left">
+        <h2 class="modal-title" id="modalTitle"></h2>
+        <div class="modal-meta" id="modalMeta"></div>
+        <p class="modal-desc" id="modalDesc"></p>
+        <div class="modal-cast" id="modalCast"></div>
+      </div>
+      <div class="modal-right">
+        <div class="modal-actions">
+          <button class="btn-play full-width" id="modalPlayBtn"><i class="fa-solid fa-play"></i> Watch Now</button>
+          <div class="download-section">
+            <p class="download-label"><i class="fa-solid fa-download"></i> Download Quality</p>
+            <div class="quality-options">
+              <button class="quality-btn" data-quality="480p">480p</button>
+              <button class="quality-btn" data-quality="720p">720p</button>
+              <button class="quality-btn active" data-quality="1080p">1080p</button>
+              <button class="quality-btn" data-quality="4K">4K UHD</button>
+            </div>
+            <button class="btn-download full-width" id="downloadBtn"><i class="fa-solid fa-download"></i> Download</button>
+          </div>
+          <button class="btn-watchlist-add" id="watchlistBtn"><i class="fa-regular fa-bookmark"></i> Add to Watchlist</button>
+        </div>
+        <div class="modal-seasons" id="modalSeasons"></div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ── VIDEO PLAYER MODAL ── -->
+<div class="player-overlay hidden" id="playerOverlay">
+  <div class="player-container">
+    <button class="player-close" id="playerClose"><i class="fa-solid fa-xmark"></i></button>
+    <div class="player-title-bar" id="playerTitleBar"></div>
+    <div class="player-screen">
+      <video class="player-video hidden" id="playerVideo" playsinline></video>
+      <div class="player-placeholder" id="playerPlaceholder">
+        <i class="fa-solid fa-circle-play player-play-icon"></i>
+        <p id="playerPlaceholderText">Streaming would play here via your backend video source</p>
+        <span class="player-subtitle" id="playerSubtitle"></span>
+      </div>
+      <div class="player-controls">
+        <div class="progress-bar" id="progressBar"><div class="progress-fill" id="progressFill"></div></div>
+        <div class="controls-row">
+          <div class="controls-left">
+            <button class="ctrl-btn" id="skipBackBtn"><i class="fa-solid fa-backward-step"></i></button>
+            <button class="ctrl-btn ctrl-play" id="playPauseBtn"><i class="fa-solid fa-pause"></i></button>
+            <button class="ctrl-btn" id="skipFwdBtn"><i class="fa-solid fa-forward-step"></i></button>
+            <span class="time-display" id="timeDisplay">00:00 / 00:00</span>
+          </div>
+          <div class="controls-right">
+            <button class="ctrl-btn" id="muteBtn"><i class="fa-solid fa-volume-high"></i></button>
+            <button class="ctrl-btn" id="ccBtn"><i class="fa-solid fa-closed-captioning"></i></button>
+            <div class="settings-menu-wrap">
+              <button class="ctrl-btn" id="settingsBtn"><i class="fa-solid fa-gear"></i></button>
+              <div class="settings-menu hidden" id="settingsMenu">
+                <div class="settings-menu-label">Playback Speed</div>
+                <button class="settings-menu-item" data-speed="0.5">0.5x</button>
+                <button class="settings-menu-item" data-speed="0.75">0.75x</button>
+                <button class="settings-menu-item active" data-speed="1">Normal</button>
+                <button class="settings-menu-item" data-speed="1.25">1.25x</button>
+                <button class="settings-menu-item" data-speed="1.5">1.5x</button>
+                <button class="settings-menu-item" data-speed="2">2x</button>
+              </div>
+            </div>
+            <button class="ctrl-btn" id="fullscreenBtn"><i class="fa-solid fa-expand"></i></button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ── REQUEST CONTENT MODAL ── -->
+<div class="modal-overlay" id="requestOverlay">
+  <div class="modal request-modal" id="requestModal">
+    <button class="modal-close" id="requestModalClose"><i class="fa-solid fa-xmark"></i></button>
+
+    <div class="request-modal-header">
+      <div class="request-modal-icon"><i class="fa-solid fa-clapperboard"></i></div>
+      <h2>Request Content</h2>
+      <p>Fill in the details below and we'll try to add it within 24–48 hours.</p>
+    </div>
+
+    <div class="request-tabs">
+      <button class="req-tab active" data-tab="form">📝 Request Form</button>
+      <button class="req-tab" data-tab="imdb">🎯 Search by IMDB ID</button>
+      <button class="req-tab" data-tab="list">📋 My Requests</button>
+    </div>
+
+    <!-- TAB: Form -->
+    <div class="req-tab-content active" id="reqTabForm">
+      <div class="req-form">
+        <div class="form-row">
+          <div class="form-group">
+            <label>Content Type <span class="req-required">*</span></label>
+            <div class="type-toggle">
+              <button class="type-btn active" data-type="movie"><i class="fa-solid fa-film"></i> Movie</button>
+              <button class="type-btn" data-type="series"><i class="fa-solid fa-tv"></i> Web Series</button>
+            </div>
+          </div>
+          <div class="form-group">
+            <label>Priority</label>
+            <div class="priority-select">
+              <button class="priority-btn" data-p="low">Low</button>
+              <button class="priority-btn active" data-p="normal">Normal</button>
+              <button class="priority-btn" data-p="high">High 🔥</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label>Title <span class="req-required">*</span></label>
+          <input type="text" id="reqTitle" class="req-input" placeholder="e.g. Interstellar, Breaking Bad…"/>
+        </div>
+
+        <div class="form-row">
+          <div class="form-group">
+            <label>Year (if known)</label>
+            <input type="number" id="reqYear" class="req-input" placeholder="e.g. 2023" min="1900" max="2030"/>
+          </div>
+          <div class="form-group">
+            <label>IMDB ID (optional)</label>
+            <input type="text" id="reqImdbId" class="req-input" placeholder="e.g. tt0816692"/>
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label>Preferred Quality</label>
+          <div class="quality-options">
+            <button class="quality-btn" data-quality="480p">480p</button>
+            <button class="quality-btn active" data-quality="720p">720p</button>
+            <button class="quality-btn" data-quality="1080p">1080p</button>
+            <button class="quality-btn" data-quality="4K">4K</button>
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label>Additional Notes</label>
+          <textarea id="reqNotes" class="req-textarea" placeholder="Any additional info — season number, language preference, dubbed/subbed…" rows="3"></textarea>
+        </div>
+
+        <div class="req-form-actions">
+          <button class="btn-play" id="submitRequestBtn"><i class="fa-solid fa-paper-plane"></i> Submit Request</button>
+          <button class="btn-info" id="clearRequestBtn"><i class="fa-solid fa-rotate-left"></i> Clear</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- TAB: IMDB Search -->
+    <div class="req-tab-content" id="reqTabImdb">
+      <div class="imdb-search-panel">
+        <div class="imdb-search-header">
+          <div class="imdb-logo-display"><span>IMDb</span></div>
+          <p>Enter an IMDB ID to fetch full movie/series details instantly.</p>
+        </div>
+        <div class="imdb-input-row">
+          <input type="text" id="imdbIdInput" class="req-input imdb-big-input" placeholder="tt0816692  or  tt0903747"/>
+          <button class="btn-play imdb-fetch-btn" id="imdbFetchBtn">
+            <i class="fa-solid fa-magnifying-glass"></i> Fetch
+          </button>
+        </div>
+        <div class="imdb-hint">
+          <i class="fa-solid fa-circle-info"></i>
+          Find the IMDB ID in the URL: <code>imdb.com/title/<strong>tt0816692</strong>/</code>
+        </div>
+        <div id="imdbFetchResult" class="imdb-fetch-result hidden"></div>
+      </div>
+    </div>
+
+    <!-- TAB: My Requests -->
+    <div class="req-tab-content" id="reqTabList">
+      <div class="req-list-panel">
+        <div class="req-list-header">
+          <h4>Your Submitted Requests</h4>
+          <button class="req-clear-all" id="clearAllRequests"><i class="fa-solid fa-trash"></i> Clear All</button>
+        </div>
+        <div id="reqListContainer">
+          <div class="req-empty-state">
+            <i class="fa-solid fa-inbox"></i>
+            <p>No requests yet. Submit your first request!</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<!-- ── SIGN IN / ACCOUNT (only used when a backend is configured in config.js) ── -->
+<div class="modal-overlay" id="authOverlay">
+  <div class="modal auth-modal" role="dialog" aria-modal="true" aria-label="Account">
+    <button class="modal-close" id="authClose" aria-label="Close"><i class="fa-solid fa-xmark"></i></button>
+
+    <div id="authFormView">
+      <div class="auth-tabs">
+        <button type="button" class="auth-tab active" data-tab="login">Sign In</button>
+        <button type="button" class="auth-tab" data-tab="register">Create Account</button>
+      </div>
+      <form id="authForm" novalidate>
+        <div class="form-group" id="authNameGroup" style="display:none">
+          <label for="authName">Name</label>
+          <input id="authName" class="req-input" type="text" autocomplete="name" maxlength="60" placeholder="Your name"/>
+        </div>
+        <div class="form-group">
+          <label for="authEmail">Email</label>
+          <input id="authEmail" class="req-input" type="email" autocomplete="email" maxlength="254" placeholder="you@example.com"/>
+        </div>
+        <div class="form-group">
+          <label for="authPassword">Password</label>
+          <input id="authPassword" class="req-input" type="password" autocomplete="current-password" maxlength="72" placeholder="Your password"/>
+          <small class="auth-hint" id="authHint"></small>
+        </div>
+        <p class="auth-error" id="authError" role="alert"></p>
+        <button type="submit" class="btn-play auth-submit" id="authSubmit">Sign In</button>
+      </form>
+      <p class="auth-note">Sign in to keep your watchlist and requests on your account.</p>
+    </div>
+
+    <div id="authAccountView" style="display:none">
+      <div class="auth-account">
+        <div class="auth-avatar" id="authAvatar"></div>
+        <div>
+          <h3 id="authAccName"></h3>
+          <p id="authAccEmail"></p>
+        </div>
+      </div>
+      <button type="button" class="btn-info auth-signout" id="authSignOut"><i class="fa-solid fa-right-from-bracket"></i> Sign Out</button>
+    </div>
+  </div>
+</div>
+
+<!-- ── WATCHLIST ── -->
+<div class="modal-overlay" id="watchlistOverlay">
+  <div class="modal watchlist-modal" role="dialog" aria-modal="true" aria-label="My watchlist">
+    <button class="modal-close" id="watchlistClose" aria-label="Close"><i class="fa-solid fa-xmark"></i></button>
+    <h2 class="watchlist-title"><i class="fa-solid fa-bookmark"></i> My Watchlist</h2>
+    <p class="watchlist-sub" id="watchlistSub"></p>
+    <div class="watchlist-list" id="watchlistList"></div>
+  </div>
+</div>
+
+<!-- ── TOAST ── -->
+<div class="toast" id="toast"></div>
+
+<!-- ── FOOTER ── -->
+<footer class="footer">
+  <div class="footer-top">
+    <div class="footer-brand">
+      <div class="nav-logo" style="margin-bottom:12px">
+        <span class="logo-icon"><i class="fa-solid fa-film"></i></span>
+        <span class="logo-text">CINE<span class="logo-accent">VAULT</span></span>
+      </div>
+      <p>Your ultimate destination for movies & web series. Stream in HD or download for offline viewing.</p>
+      <div class="social-links">
+        <a href="#"><i class="fa-brands fa-twitter"></i></a>
+        <a href="#"><i class="fa-brands fa-instagram"></i></a>
+        <a href="#"><i class="fa-brands fa-youtube"></i></a>
+        <a href="#"><i class="fa-brands fa-discord"></i></a>
+      </div>
+    </div>
+    <div class="footer-links">
+      <div class="footer-col">
+        <h4>Browse</h4>
+        <ul>
+          <li><a href="#">Movies</a></li>
+          <li><a href="#">Web Series</a></li>
+          <li><a href="#">Trending</a></li>
+          <li><a href="#">Top Rated</a></li>
+          <li><a href="#">New Releases</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Genres</h4>
+        <ul>
+          <li><a href="#">Action</a></li>
+          <li><a href="#">Drama</a></li>
+          <li><a href="#">Comedy</a></li>
+          <li><a href="#">Thriller</a></li>
+          <li><a href="#">Sci-Fi</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Support</h4>
+        <ul>
+          <li><a href="#">FAQ</a></li>
+          <li><a href="#">Contact Us</a></li>
+          <li><a href="#">Privacy Policy</a></li>
+          <li><a href="#">Terms of Service</a></li>
+          <li><a href="#">DMCA</a></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p>© 2024 CineVault. Built with MERN Stack. For educational purposes only.</p>
+    <p class="footer-disclaimer">All content shown uses placeholder data. Integrate with TMDB API or your own backend for real content.</p>
+  </div>
+</footer>
+
+<script src="config.js"></script>
+<script src="auth.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

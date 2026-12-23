@@ -1,0 +1,14 @@
+# Real movie files — copyrighted and multiple GB each. They stay on your own computer only.
+# (GitHub also rejects any single file over 100 MB, so these could never be pushed anyway.)
+movies data/
+
+# SECRETS — the backend's .env holds your database password and token secret. NEVER commit it.
+.env
+.env.*
+!.env.example
+
+# Dependencies and clutter
+node_modules/
+.DS_Store
+Thumbs.db
+*.log

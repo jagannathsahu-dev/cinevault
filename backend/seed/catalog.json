@@ -1,0 +1,572 @@
+{
+  "movies": [
+    {
+      "id": 1,
+      "type": "movie",
+      "title": "Dune: Part Two",
+      "year": 2024,
+      "rating": 8.8,
+      "genre": [
+        "sci-fi",
+        "action"
+      ],
+      "genreLabel": "Sci-Fi · Epic",
+      "duration": "2h 46m",
+      "poster": "https://image.tmdb.org/t/p/w500/1pdfLvkbY9ohJlCjQH2CZjjYVvJ.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/original/xOMo8BRK7PfcJv9JCnx7s5hj0PX.jpg",
+      "desc": "Paul Atreides unites with Chani and the Fremen while on a warpath of revenge against the conspirators who destroyed his family.",
+      "cast": "Timothée Chalamet, Zendaya, Rebecca Ferguson",
+      "badge": "NEW",
+      "trending": true,
+      "topRated": true,
+      "video": "movies data/Dune Part Two 2024.mkv"
+    },
+    {
+      "id": 2,
+      "type": "movie",
+      "title": "Oppenheimer",
+      "year": 2023,
+      "rating": 8.9,
+      "genre": [
+        "drama",
+        "thriller"
+      ],
+      "genreLabel": "Drama · History",
+      "duration": "3h 0m",
+      "poster": "https://image.tmdb.org/t/p/w500/8Gxv8gSFCU0XGDykEGv7zR1n2ua.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/original/fm6KqXpk3M2HVveHwCrBSSBaO0V.jpg",
+      "desc": "The story of J. Robert Oppenheimer's role in the development of the atomic bomb during World War II.",
+      "cast": "Cillian Murphy, Emily Blunt, Matt Damon",
+      "badge": "TOP",
+      "trending": true,
+      "topRated": true,
+      "video": "movies data/Oppenheimer 2023.mkv"
+    },
+    {
+      "id": 3,
+      "type": "movie",
+      "title": "Poor Things",
+      "year": 2023,
+      "rating": 8.1,
+      "genre": [
+        "drama",
+        "comedy"
+      ],
+      "genreLabel": "Drama · Fantasy",
+      "duration": "2h 21m",
+      "poster": "Posters/Poor Things.jpg",
+      "backdrop": "Posters/Poor Thing (T).jpeg",
+      "desc": "A young woman revived by an eccentric scientist goes on a fantastical journey of self-discovery.",
+      "cast": "Emma Stone, Mark Ruffalo, Willem Dafoe",
+      "badge": null,
+      "trending": false,
+      "topRated": true,
+      "video": "movies data/Poor Things 2023.mkv"
+    },
+    {
+      "id": 4,
+      "type": "movie",
+      "title": "Killers of the Flower Moon",
+      "year": 2023,
+      "rating": 7.7,
+      "genre": [
+        "drama",
+        "thriller"
+      ],
+      "genreLabel": "Crime · Drama",
+      "duration": "3h 26m",
+      "poster": "Posters/Killers of the Flower Moon.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/original/1X7vow16X7CnCoexXh4H4F2yDJv.jpg",
+      "desc": "Members of the Osage Nation are murdered under mysterious circumstances in 1920s Oklahoma, sparking a nascent FBI investigation.",
+      "cast": "Leonardo DiCaprio, Lily Gladstone, Robert De Niro",
+      "badge": null,
+      "trending": true,
+      "topRated": false,
+      "video": "movies data/Killers Of The Flower Moon 2023.mkv"
+    },
+    {
+      "id": 5,
+      "type": "movie",
+      "title": "The Zone of Interest",
+      "year": 2023,
+      "rating": 7.5,
+      "genre": [
+        "drama"
+      ],
+      "genreLabel": "Drama · War",
+      "duration": "1h 45m",
+      "poster": "Posters/The Zone of Interest.jpg",
+      "backdrop": "Posters/The Zone Of Interest (T).webp",
+      "desc": "The commandant of Auschwitz and his wife try to build a dream life for their family next to the camp.",
+      "cast": "Christian Friedel, Sandra Hüller",
+      "badge": null,
+      "trending": false,
+      "topRated": true,
+      "video": "movies data/The Zone of Interest 2023.mkv"
+    },
+    {
+      "id": 6,
+      "type": "movie",
+      "title": "Alien: Romulus",
+      "year": 2024,
+      "rating": 7.4,
+      "genre": [
+        "sci-fi",
+        "horror"
+      ],
+      "genreLabel": "Sci-Fi · Horror",
+      "duration": "1h 59m",
+      "poster": "https://image.tmdb.org/t/p/w500/b33nnKl1GSFbao4l3fZDDqsMx0F.jpg",
+      "backdrop": "Posters/Alien Romulus (T).jpg",
+      "desc": "While scavenging the deep ends of a derelict space station, a group of young colonists come face to face with the most terrifying life form in the universe.",
+      "cast": "Cailee Spaeny, David Jonsson, Archie Renaux",
+      "badge": "NEW",
+      "trending": true,
+      "topRated": false,
+      "video": "movies data/Alien Romulus 2024.mkv"
+    },
+    {
+      "id": 7,
+      "type": "movie",
+      "title": "Inside Out 2",
+      "year": 2024,
+      "rating": 7.8,
+      "genre": [
+        "animation",
+        "comedy"
+      ],
+      "genreLabel": "Animation · Comedy",
+      "duration": "1h 40m",
+      "poster": "https://image.tmdb.org/t/p/w500/vpnVM9B6NMmQpWeZvzLvDESb2QY.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/original/xg27NrXi7VXCGUr7MG75UqLl6Vg.jpg",
+      "desc": "Teenager Riley's mind headquarters is experiencing a sudden demolition to make room for something entirely unexpected: new Emotions.",
+      "cast": "Amy Poehler, Maya Hawke, Kensington Tallman",
+      "badge": "TOP",
+      "trending": true,
+      "topRated": true,
+      "video": "movies data/Inside Out 2.mkv"
+    },
+    {
+      "id": 8,
+      "type": "movie",
+      "title": "Deadpool & Wolverine",
+      "year": 2024,
+      "rating": 7.9,
+      "genre": [
+        "action",
+        "comedy"
+      ],
+      "genreLabel": "Action · Comedy",
+      "duration": "2h 7m",
+      "poster": "https://image.tmdb.org/t/p/w500/8cdWjvZQUExUUTzyp4t6EDMubfO.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/original/yDHYTfA3R0jFYba16jBB1ef8oIt.jpg",
+      "desc": "Deadpool is recruited by the Time Variance Authority to help protect the existence of the Marvel Multiverse.",
+      "cast": "Ryan Reynolds, Hugh Jackman, Emma Corrin",
+      "badge": "NEW",
+      "trending": true,
+      "topRated": false,
+      "video": "movies data/Deadpool And Wolverine 2024.mkv"
+    },
+    {
+      "id": 11,
+      "type": "movie",
+      "title": "Captain America: Brave New World",
+      "year": 2025,
+      "rating": 6.3,
+      "genre": [
+        "action",
+        "sci-fi"
+      ],
+      "genreLabel": "Action · Sci-Fi",
+      "duration": "1h 58m",
+      "poster": "Posters/Captain America Brave New World.jpg",
+      "backdrop": "Posters/Captain America Brave New World (T).jpg",
+      "desc": "Sam Wilson steps up as the new Captain America and finds himself in a conspiracy threatening to put the world at risk.",
+      "cast": "Anthony Mackie, Harrison Ford, Danny Ramirez",
+      "badge": "NEW",
+      "trending": true,
+      "topRated": false,
+      "video": "movies data/Captain America Brave New World 2025.mkv"
+    },
+    {
+      "id": 14,
+      "type": "movie",
+      "title": "Thunderbolts*",
+      "year": 2025,
+      "rating": 7.4,
+      "genre": [
+        "action",
+        "sci-fi"
+      ],
+      "genreLabel": "Action · Superhero",
+      "duration": "2h 7m",
+      "poster": "Posters/Thunderbolts.jpg",
+      "backdrop": "Posters/Thunderbolts (T).jpg",
+      "desc": "A group of antiheroes are sent on a dangerous mission that forces them to confront the darker sides of their pasts.",
+      "cast": "Florence Pugh, Sebastian Stan, David Harbour",
+      "badge": "NEW",
+      "trending": true,
+      "topRated": false,
+      "video": "movies data/Thunderbolts 2025.mkv"
+    },
+    {
+      "id": 15,
+      "type": "movie",
+      "title": "Lilo & Stitch",
+      "year": 2025,
+      "rating": 7.1,
+      "genre": [
+        "animation",
+        "comedy"
+      ],
+      "genreLabel": "Animation · Family",
+      "duration": "1h 48m",
+      "poster": "Posters/Lilo & Stitch.jpg",
+      "backdrop": "Posters/Lilo & Stitch (T).jpg",
+      "desc": "A lonely Hawaiian girl befriends a runaway alien experiment, discovering that family means nobody gets left behind — or forgotten.",
+      "cast": "Maia Kealoha, Sydney Agudong, Chris Sanders",
+      "badge": null,
+      "trending": true,
+      "topRated": false,
+      "video": "movies data/Lilo and Stitch 2025.mkv"
+    },
+    {
+      "id": 17,
+      "type": "movie",
+      "title": "F1",
+      "year": 2025,
+      "rating": 7.6,
+      "genre": [
+        "action",
+        "drama"
+      ],
+      "genreLabel": "Sports · Drama",
+      "duration": "2h 35m",
+      "poster": "Posters/F1.jpg",
+      "backdrop": "Posters/F1 (T).jpg",
+      "desc": "A Formula 1 driver comes out of retirement to mentor and partner with a younger teammate at a struggling team fighting for survival.",
+      "cast": "Brad Pitt, Damson Idris, Kerry Condon",
+      "badge": "NEW",
+      "trending": true,
+      "topRated": true,
+      "video": "movies data/F1 2025.mp4"
+    },
+    {
+      "id": 18,
+      "type": "movie",
+      "title": "Superman",
+      "year": 2025,
+      "rating": 7.3,
+      "genre": [
+        "action",
+        "sci-fi"
+      ],
+      "genreLabel": "Action · Superhero",
+      "duration": "2h 9m",
+      "poster": "https://upload.wikimedia.org/wikipedia/en/3/32/Superman_%282025_film%29_poster.jpg",
+      "backdrop": "https://placehold.co/1280x720/080b10/f5a623?text=Superman&font=playfair-display",
+      "desc": "Superman navigates his Kryptonian heritage and human upbringing as the embodiment of truth, justice, and the American way.",
+      "cast": "David Corenswet, Rachel Brosnahan, Nicholas Hoult",
+      "badge": "NEW",
+      "trending": true,
+      "topRated": true,
+      "video": "movies data/Superman 2025.mp4"
+    },
+    {
+      "id": 19,
+      "type": "movie",
+      "title": "Sinners",
+      "year": 2025,
+      "rating": 7.8,
+      "genre": [
+        "horror",
+        "drama"
+      ],
+      "genreLabel": "Horror · Period Drama",
+      "duration": "2h 17m",
+      "poster": "Posters/Sinners.jpg",
+      "backdrop": "https://placehold.co/1280x720/080b10/f5a623?text=Sinners&font=playfair-display",
+      "desc": "Trying to leave their troubled lives behind, twin brothers return to their hometown to start again, only to find a new danger waiting for them.",
+      "cast": "Michael B. Jordan, Miles Caton, Hailee Steinfeld",
+      "badge": "NEW",
+      "trending": true,
+      "topRated": true,
+      "video": "movies data/Sinners 2025.mkv"
+    },
+    {
+      "id": 20,
+      "type": "movie",
+      "title": "The Fantastic Four: First Steps",
+      "year": 2025,
+      "rating": 7.4,
+      "genre": [
+        "action",
+        "sci-fi"
+      ],
+      "genreLabel": "Action · Superhero",
+      "duration": "1h 55m",
+      "poster": "Posters/The Fantastic Four First Steps.jpg",
+      "backdrop": "https://placehold.co/1280x720/080b10/f5a623?text=The%20Fantastic%20Four%3A%20First%20Steps&font=playfair-display",
+      "desc": "Marvel's First Family faces its most daunting challenge yet in a retro-futuristic world, forced to balance their roles as heroes with the strength of their family bond.",
+      "cast": "Pedro Pascal, Vanessa Kirby, Joseph Quinn",
+      "badge": null,
+      "trending": true,
+      "topRated": false,
+      "video": "movies data/The Fantastic Four First Steps 2025.mkv"
+    },
+    {
+      "id": 21,
+      "type": "movie",
+      "title": "Mission: Impossible – The Final Reckoning",
+      "year": 2025,
+      "rating": 7.5,
+      "genre": [
+        "action",
+        "thriller"
+      ],
+      "genreLabel": "Action · Thriller",
+      "duration": "2h 49m",
+      "poster": "Posters/Mission Impossible The Final Reckoning.jpg",
+      "backdrop": "https://placehold.co/1280x720/080b10/f5a623?text=Mission%3A%20Impossible%20%E2%80%93%20The%20Final%20Reckoning&font=playfair-display",
+      "desc": "Ethan Hunt and the IMF team race against time after a mysterious rogue AI infiltrates global intelligence systems everywhere.",
+      "cast": "Tom Cruise, Hayley Atwell, Ving Rhames",
+      "badge": null,
+      "trending": true,
+      "topRated": true,
+      "video": "movies data/Mission Impossible-The Final Reckoning 2025.mkv"
+    },
+    {
+      "id": 22,
+      "type": "movie",
+      "title": "Wicked: For Good",
+      "year": 2025,
+      "rating": 7.7,
+      "genre": [
+        "romance",
+        "drama"
+      ],
+      "genreLabel": "Musical · Fantasy",
+      "duration": "2h 18m",
+      "poster": "Posters/Wicked For Good.jpg",
+      "backdrop": "https://placehold.co/1280x720/080b10/f5a623?text=Wicked%3A%20For%20Good&font=playfair-display",
+      "desc": "The continuation of the untold story of the witches of Oz, as Elphaba and Glinda's fates diverge in the shadow of a falling regime.",
+      "cast": "Cynthia Erivo, Ariana Grande, Jonathan Bailey",
+      "badge": "NEW",
+      "trending": true,
+      "topRated": false,
+      "video": "movies data/Wicked For Good 2025.mkv"
+    },
+    {
+      "id": 25,
+      "type": "movie",
+      "title": "28 Years Later",
+      "year": 2025,
+      "rating": 7.1,
+      "genre": [
+        "horror"
+      ],
+      "genreLabel": "Horror · Post-Apocalyptic",
+      "duration": "1h 55m",
+      "poster": "Posters/28 Years Later.jpg",
+      "backdrop": "https://placehold.co/1280x720/080b10/f5a623?text=28%20Years%20Later&font=playfair-display",
+      "desc": "Decades after the rage virus escaped a biological weapons lab, a group of survivors live on a small isolated island connected by a single, heavily-defended causeway.",
+      "cast": "Jodie Comer, Aaron Taylor-Johnson, Ralph Fiennes",
+      "badge": "NEW",
+      "trending": true,
+      "topRated": true,
+      "video": "movies data/28 Years Later 2025.mkv"
+    },
+    {
+      "id": 26,
+      "type": "movie",
+      "title": "One Battle After Another",
+      "year": 2025,
+      "rating": 8.1,
+      "genre": [
+        "thriller",
+        "drama"
+      ],
+      "genreLabel": "Thriller · Drama",
+      "duration": "2h 42m",
+      "poster": "Posters/One Battle After Another.jpg",
+      "backdrop": "https://placehold.co/1280x720/080b10/f5a623?text=One%20Battle%20After%20Another&font=playfair-display",
+      "desc": "A group of former revolutionaries reunite when a thought-dead nemesis resurfaces after 16 years, forcing a father to protect his daughter.",
+      "cast": "Leonardo DiCaprio, Sean Penn, Teyana Taylor",
+      "badge": "TOP",
+      "trending": true,
+      "topRated": true,
+      "video": "movies data/One Battle After Another 2025.mp4"
+    },
+    {
+      "id": 31,
+      "type": "movie",
+      "title": "Avatar: Fire and Ash",
+      "year": 2025,
+      "rating": 7.9,
+      "genre": [
+        "sci-fi",
+        "action"
+      ],
+      "genreLabel": "Sci-Fi · Epic",
+      "duration": "3h 15m",
+      "poster": "Posters/Avatar Fire and Ash.jpg",
+      "backdrop": "https://placehold.co/1280x720/080b10/f5a623?text=Avatar%3A%20Fire%20and%20Ash&font=playfair-display",
+      "desc": "Jake Sully and Neytiri's family confront a fierce and brutal new Na'vi tribe, the Ash People, led by the fire-scarred warlord Varang.",
+      "cast": "Sam Worthington, Zoe Saldaña, Stephen Lang",
+      "badge": "NEW",
+      "trending": true,
+      "topRated": true,
+      "video": "movies data/Avatar - Fire and Ash 2025.mkv"
+    },
+    {
+      "id": 34,
+      "type": "movie",
+      "title": "Scream 7",
+      "year": 2026,
+      "rating": 6.7,
+      "genre": [
+        "horror",
+        "thriller"
+      ],
+      "genreLabel": "Horror · Slasher",
+      "duration": "1h 51m",
+      "poster": "Posters/Scream 7.jpg",
+      "backdrop": "Posters/Scream 7 (T).jpg",
+      "desc": "Ghostface returns to Woodsboro one more time, forcing original survivor Sidney Prescott back into a fight she thought was long over.",
+      "cast": "Neve Campbell, Courteney Cox, Scott Foley",
+      "badge": "NEW",
+      "trending": true,
+      "topRated": false,
+      "video": "movies data/Scream 7 2026.mkv"
+    },
+    {
+      "id": 36,
+      "type": "movie",
+      "title": "Project Hail Mary",
+      "year": 2026,
+      "rating": 7.8,
+      "genre": [
+        "sci-fi",
+        "drama"
+      ],
+      "genreLabel": "Sci-Fi · Adventure",
+      "duration": "2h 20m",
+      "poster": "Posters/Project Hail Mary.jpg",
+      "backdrop": "https://placehold.co/1280x720/080b10/f5a623?text=Project%20Hail%20Mary&font=playfair-display",
+      "desc": "A lone astronaut wakes up on a spacecraft with no memory, tasked with saving humanity from an extinction-level threat — if he can remember how.",
+      "cast": "Ryan Gosling, Sandra Hüller",
+      "badge": "NEW",
+      "trending": true,
+      "topRated": true,
+      "video": "movies data/Project Hail Mary 2026.mkv"
+    },
+    {
+      "id": 38,
+      "type": "movie",
+      "title": "Avengers: Doomsday",
+      "year": 2026,
+      "rating": 8,
+      "genre": [
+        "action",
+        "sci-fi"
+      ],
+      "genreLabel": "Action · Superhero",
+      "duration": "2h 35m",
+      "poster": "Posters/Avengers Doomsday.jpg",
+      "backdrop": "Posters/Avengers Doomsday (T).jpg",
+      "desc": "Coming Soon — Earth's mightiest heroes assemble once more to face their most formidable threat yet, as multiversal forces converge on a single battlefield.",
+      "cast": "Robert Downey Jr., ensemble cast",
+      "badge": "COMING SOON",
+      "trending": true,
+      "topRated": true
+    },
+    {
+      "id": 39,
+      "type": "movie",
+      "title": "Toy Story 5",
+      "year": 2026,
+      "rating": 7.3,
+      "genre": [
+        "animation",
+        "comedy"
+      ],
+      "genreLabel": "Animation · Family",
+      "duration": "1h 42m",
+      "poster": "Posters/Toy Story 5.jpg",
+      "backdrop": "Posters/Toy Story 5 (T).jpg",
+      "desc": "Woody, Buzz, and the gang face their strangest challenge yet when a new screen-obsessed toy arrives and threatens to replace them all.",
+      "cast": "Tom Hanks, Tim Allen, Annie Potts",
+      "badge": null,
+      "trending": true,
+      "topRated": false,
+      "video": "movies data/Toy Story 5 2026.mkv"
+    },
+    {
+      "id": 41,
+      "type": "movie",
+      "title": "Spider-Man: Brand New Day",
+      "year": 2026,
+      "rating": 7.4,
+      "genre": [
+        "action",
+        "sci-fi"
+      ],
+      "genreLabel": "Action · Superhero",
+      "duration": "2h 12m",
+      "poster": "Posters/Spider Man Brand New Day.jpg",
+      "backdrop": "Posters/Spider Man Brand New Day (T).jpg",
+      "desc": "With his identity public and his life upended, Peter Parker must navigate a world that now knows exactly who's under the mask.",
+      "cast": "Tom Holland, Zendaya, Sadie Sink",
+      "badge": "NEW",
+      "trending": true,
+      "topRated": false,
+      "video": "movies data/Spider-Man Brand New Day 2025.mkv"
+    }
+  ],
+  "series": [
+    {
+      "id": 101,
+      "type": "series",
+      "title": "The Last of Us",
+      "year": 2023,
+      "rating": 8.8,
+      "genre": [
+        "drama",
+        "thriller"
+      ],
+      "genreLabel": "Drama · Post-Apocalyptic",
+      "duration": "2 Seasons",
+      "poster": "https://image.tmdb.org/t/p/w500/uKvVjHNqB5VmOrdxqAt2F7J78ED.jpg",
+      "backdrop": "Posters/The Last of Us (T).avif",
+      "desc": "Joel and Ellie must survive in a post-apocalyptic world overrun by a fungal infection that turns humans into aggressive creatures.",
+      "cast": "Pedro Pascal, Bella Ramsey, Gabriel Luna",
+      "badge": "S2",
+      "trending": true,
+      "topRated": true,
+      "seasons": 2,
+      "episodesPerSeason": 9
+    },
+    {
+      "id": 102,
+      "type": "series",
+      "title": "House of the Dragon",
+      "year": 2022,
+      "rating": 8.5,
+      "genre": [
+        "drama",
+        "action"
+      ],
+      "genreLabel": "Fantasy · Drama",
+      "duration": "2 Seasons",
+      "poster": "https://image.tmdb.org/t/p/w500/t9XkeE7HzOsdQcDDDapDYh8Rrmt.jpg",
+      "backdrop": "Posters/House of the Dragon (T).jpg",
+      "desc": "The story of House Targaryen set 200 years before the events of Game of Thrones — a civil war about the Iron Throne.",
+      "cast": "Paddy Considine, Emma D'Arcy, Matt Smith",
+      "badge": "S2",
+      "trending": true,
+      "topRated": true,
+      "seasons": 2,
+      "episodesPerSeason": 8
+    }
+  ]
+}
